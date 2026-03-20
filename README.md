@@ -24,7 +24,7 @@ Admin panel Next.js untuk mengelola data Piutang Dana Penyertaan BUMDesa Sari Gu
 Buat file .env.local di root project:
 
 ```
-GOOGLE_SPREADSHEET_ID=1mHQtfarCoy7ebqlEhM5Q4URExYehe6ump4Y_bztyVLc
+GOOGLE_SPREADSHEET_ID=---------
 GOOGLE_CLIENT_EMAIL=your-service-account@your-project.iam.gserviceaccount.com
 GOOGLE_PRIVATE_KEY="-----BEGIN RSA PRIVATE KEY-----\nISI_PRIVATE_KEY\n-----END RSA PRIVATE KEY-----\n"
 ```
